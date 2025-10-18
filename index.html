@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="notification" id="successNotif">
+    <span id="notifMessage">Action successful</span>
+  </div>
+
+  <header class="header">
+    <h1>📝 My To-Do Dashboard</h1>
+  </header>
+
+  <main class="container"></main>
+    <div class="dashboard">
+      <div class="stat total">
+        <p>TOTAL TASKS</p>
+        <h2 id="total">0</h2>
+      </div>
+      <div class="stat completed">
+        <p>COMPLETED</p>
+        <h2 id="completed">0</h2>
+      </div>
+      <div class="stat pending">
+        <p>PENDING</p>
+        <h2 id="pending">0</h2>
+      </div>
+      <div class="stat progress">
+        <p>PROGRESS</p>
+        <h2 id="progress">0%</h2>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </div>
+    </div>
+
+    <hr>
+
+    <form id="todo-form">
+      <input type="text" id="todo-input" placeholder="Add a todo..." />
+      <input type="date" id="todo-date" />
+      <button type="submit" id="add-btn">+</button>
+    </form>
+
+    <div class="top-controls">
+      <div class="search-container">
+        <input type="text" id="searchInput" placeholder="🔍 Search tasks...">
+      </div>
+      <div class="filter-sort-container">
+        <select id="filter">
+          <option value="all">All</option>
+          <option value="completed">Completed</option>
+          <option value="pending">Pending</option>
+        </select>
+        <button id="delete-all" class="delete-all-btn">🗑️ DELETE ALL</button>
+      </div>
+    </div>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Task</th>
+            <th>Due Date</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+      </table>
+
+      <div class="table-scroll">
+        <table>
+          <tbody id="todo-list">
+            <tr><td colspan="4" class="empty">No tasks found</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <p>Made with ❤️ by <b>Krishna Falmaasa Mudya</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
